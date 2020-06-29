@@ -8,3 +8,4 @@ There are several know bugs or issues with Bluez
 * Notifications don't always arrive in the right order when the device sends it very fast. No workaround known.
 * Most adapters cannot handle scanning and connecting at the same time. Workardound is to stop scanning before connecting.
 * The amount of advertisement events received various per BT adapter. For example, the Raspberry Pi gives very few advertisements, +/- once per second while other adapters like the CSR-based dongles give every advertisement sent. Probably a driver issue.
+* Internally the discovery is restarted every 10 seconds by Bluez. If you try to stop it at exactly the same time, Bluez will hang and needs to be restarted. Workaround, control discovery yourself by restarting scanning every 8 or 9 seconds.
