@@ -1,0 +1,1 @@
+How to debug Bluez in case of issues
